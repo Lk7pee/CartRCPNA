@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Adicione a linha Sitemap quando o domínio definitivo estiver configurado.
+# Sitemap: https://www.seudominio.com.br/sitemap.xml

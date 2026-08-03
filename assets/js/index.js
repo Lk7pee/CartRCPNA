@@ -1,0 +1,39 @@
+(function () {
+  const c = window.SITE_CONFIG;
+  const serviceGrid = document.querySelector("[data-services]");
+  serviceGrid.innerHTML = window.SERVICES.map((s, index) => `
+    <article class="service-card">
+      <span class="service-number" aria-hidden="true">0${index + 1}</span>
+      <p class="eyebrow">${s.etiqueta}</p><h3>${s.titulo}</h3><p>${s.resumo}</p>
+      <a href="${s.slug}.html" aria-label="Saiba mais sobre ${s.titulo}">Saiba mais →</a>
+    </article>`).join("");
+
+  const faqButtons = document.querySelectorAll(".faq-question");
+  faqButtons.forEach(button => button.addEventListener("click", () => {
+    const expanded = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", String(!expanded));
+    document.getElementById(button.getAttribute("aria-controls")).hidden = expanded;
+  }));
+
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    form.querySelectorAll(".field-error").forEach(el => el.textContent = "");
+    if (form.website.value) return;
+    if (!form.checkValidity()) {
+      [...form.elements].forEach(field => {
+        if (!field.validity || field.validity.valid) return;
+        const error = document.getElementById(`${field.id}-error`);
+        if (error) error.textContent = field.validity.typeMismatch ? "Informe um e-mail válido." : "Preencha este campo corretamente.";
+      });
+      form.reportValidity();
+      return;
+    }
+    const subject = `[Site RCPN] ${form.assunto.value}`;
+    const body = `Nome: ${form.nome.value}\nE-mail para resposta: ${form.email.value}\n\nMensagem:\n${form.mensagem.value}`;
+    const device = window.openCartorioEmail({ subject, body });
+    status.hidden = false;
+    status.textContent = device === "mobile" ? "Abrindo o aplicativo de e-mail do dispositivo…" : "Abrindo o Gmail com a mensagem preenchida…";
+  });
+})();
