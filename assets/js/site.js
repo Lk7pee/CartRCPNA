@@ -15,7 +15,6 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu"><span></span><span></span><span></span></button>
       <nav id="menu-principal" class="main-nav" aria-label="Navegação principal">
         ${link("#sobre", "Sobre")}${link("#servicos", "Serviços")}${link("#servicos-digitais", "CRC Digital")}
-        <a href="${c.justicaAberta}" target="_blank" rel="noopener noreferrer">Justiça Aberta <span class="sr-only">(abre em nova aba)</span></a>
         ${link("#contato", "Contato")}${link("#duvidas", "Dúvidas")}
       </nav>
     </div></div>`;
@@ -24,7 +23,7 @@
   document.querySelector("[data-site-footer]").innerHTML = `
     <div class="container footer-grid">
       <div><div class="footer-brand"><span class="logo-placeholder small" aria-hidden="true">LOGO</span><strong>${c.nomeCurto}</strong></div><p>${c.nomeInstituicao}</p><p>CNS ${c.cns} · CNPJ ${c.cnpj}</p><p>${c.responsavel} · ${c.cargoResponsavel}</p></div>
-      <div><h2>Navegação</h2><a href="${homePrefix || "index.html"}">Início</a>${link("#sobre", "Sobre")}${link("#servicos", "Serviços")}${link("#contato", "Contato")}<a href="politica-privacidade.html">Política de Privacidade</a></div>
+      <div><h2>Navegação</h2><a href="${homePrefix || "index.html"}">Início</a>${link("#sobre", "Sobre")}${link("#servicos", "Serviços")}<a href="${c.justicaAberta}" target="_blank" rel="noopener noreferrer">Justiça Aberta <span class="sr-only">(abre em nova aba)</span></a>${link("#contato", "Contato")}<a href="politica-privacidade.html">Política de Privacidade</a></div>
       <div><h2>Fale conosco</h2><a href="tel:+5581985093030">${c.telefoneServentia}</a><a href="mailto:${c.email}">${c.email}</a><a href="https://wa.me/${c.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp <span class="sr-only">(abre em nova aba)</span></a>${instagram}<p>${c.endereco}, CEP ${c.cep}</p></div>
     </div><div class="container footer-bottom"><span>© ${c.anoCopyright} ${c.nomeCurto}. Direitos reservados.</span><span>Desenvolvido por: ${c.desenvolvedor}</span></div>`;
 

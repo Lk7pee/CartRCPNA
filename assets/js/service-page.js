@@ -1,7 +1,18 @@
 (function () {
+  const c = window.SITE_CONFIG;
   const slug = document.body.dataset.service;
-  const service = window.SERVICES.find(item => item.slug === slug);
+  const service = window.SERVICES.find(item => item.slug === slug || (item.aliases || []).includes(slug));
   if (!service) { location.href = "404.html"; return; }
+  const setMeta = (selector, attribute, value) => {
+    const meta = document.querySelector(selector);
+    if (meta) meta.setAttribute(attribute, value);
+  };
+  if (service.seoTitle) document.title = service.seoTitle;
+  if (service.seoDescription) {
+    setMeta('meta[name="description"]', "content", service.seoDescription);
+    setMeta('meta[property="og:description"]', "content", service.seoDescription);
+  }
+  setMeta('meta[property="og:title"]', "content", service.seoTitle || `${service.titulo} | ${c.nomeCurto}`);
   document.querySelector("[data-service-content]").innerHTML = `
     <section class="page-hero"><div class="container"><nav class="breadcrumb" aria-label="Trilha de navegação"><a href="index.html">Início</a> / <a href="index.html#servicos">Serviços</a> / <span aria-current="page">${service.titulo}</span></nav><span class="eyebrow">${service.etiqueta}</span><h1>${service.titulo}</h1><p class="lead">${service.introducao}</p><div class="page-actions"><a class="btn btn-primary" href="index.html">Voltar ao início</a><a class="btn btn-secondary" href="index.html#servicos">Voltar para serviços</a></div></div></section>
     <section class="section"><div class="narrow">

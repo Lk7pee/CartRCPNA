@@ -1,9 +1,25 @@
 (function () {
-  const c = window.SITE_CONFIG;
+  const services = window.SERVICES;
+  const bySlug = slug => services.find(service => service.slug === slug);
+
+  const shortcutGrid = document.querySelector("[data-service-shortcuts]");
+  if (shortcutGrid) {
+    shortcutGrid.innerHTML = window.SERVICE_SHORTCUTS.map((slug, index) => {
+      const service = bySlug(slug);
+      if (!service) return "";
+      return `
+        <a class="shortcut-card" href="${service.slug}.html">
+          <span>${String(index + 1).padStart(2, "0")}</span>
+          <strong>${service.tituloCurto}</strong>
+          <small>${service.atalhoResumo}</small>
+        </a>`;
+    }).join("");
+  }
+
   const serviceGrid = document.querySelector("[data-services]");
-  serviceGrid.innerHTML = window.SERVICES.map((s, index) => `
+  serviceGrid.innerHTML = services.map((s, index) => `
     <article class="service-card">
-      <span class="service-number" aria-hidden="true">0${index + 1}</span>
+      <span class="service-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
       <p class="eyebrow">${s.etiqueta}</p><h3>${s.titulo}</h3><p>${s.resumo}</p>
       <a href="${s.slug}.html" aria-label="Saiba mais sobre ${s.titulo}">Saiba mais →</a>
     </article>`).join("");

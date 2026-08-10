@@ -1,44 +1,187 @@
 window.SERVICES = [
   {
-    slug: "registro-de-nascimento",
-    etiqueta: "Registro Civil",
-    titulo: "Registro de nascimento",
-    resumo: "Formalização do nascimento para garantir identidade civil e acesso à cidadania.",
-    introducao: "O registro de nascimento é o ato que reconhece oficialmente a existência da pessoa perante o Estado.",
-    atendimento: "Entre em contato com a serventia antes de comparecer para confirmar a documentação aplicável ao seu caso.",
+    slug: "registro-civil",
+    aliases: ["registro-de-nascimento", "registro-de-obito"],
+    etiqueta: "Serviço",
+    titulo: "Registro de nascimento, casamento e óbito",
+    tituloCurto: "Registros civis",
+    resumo: "Orientação para registros essenciais da vida civil, conforme a situação e a documentação apresentada.",
+    atalhoResumo: "Nascimento, casamento e óbito",
+    introducao: "A serventia orienta sobre registros essenciais da vida civil, conforme a situação apresentada e a documentação disponível.",
+    atendimento: "Antes de comparecer, confirme com a serventia quais informações e documentos são necessários para o registro pretendido.",
     comoFunciona: [
-      "O atendimento começa com a apresentação das informações e dos documentos pertinentes à situação do nascimento.",
-      "Após a conferência, a serventia orientará os interessados sobre as etapas necessárias para a prática do ato."
+      "O atendimento começa com a identificação do ato pretendido e a conferência inicial das informações fornecidas.",
+      "A equipe orienta sobre as etapas aplicáveis e sobre eventual necessidade de complementação documental."
     ],
-    documentos: ["[DOCUMENTOS DOS GENITORES OU DECLARANTES]", "[DOCUMENTO RELATIVO AO NASCIMENTO]", "[OUTROS DOCUMENTOS, CONFORME O CASO]"],
-    orientacaoImportante: "Os requisitos podem variar conforme as circunstâncias. Confirme previamente as orientações com a serventia."
+    documentos: [
+      "Informações do ato pretendido e das pessoas envolvidas.",
+      "Documentos pessoais dos interessados, declarantes ou representantes, conforme o caso.",
+      "Outras informações ou documentos poderão ser solicitados após análise da serventia."
+    ],
+    orientacaoImportante: "Documentos, requisitos, prazos e valores podem variar conforme o caso. Confirme as informações diretamente com a serventia antes de comparecer.",
+    seoTitle: "Registro Civil em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre registro de nascimento, casamento e óbito no RCPN Abreu e Lima."
   },
   {
-    slug: "habilitacao-de-casamento",
-    etiqueta: "Registro Civil",
-    titulo: "Habilitação de casamento",
-    resumo: "Orientação e processamento do procedimento que antecede a celebração do casamento civil.",
-    introducao: "A habilitação verifica as informações e os requisitos necessários para a realização do casamento civil.",
-    atendimento: "O casal deve consultar a serventia para receber a lista atualizada de documentos e as orientações correspondentes.",
+    slug: "segunda-via-certidao",
+    etiqueta: "Serviço",
+    titulo: "Segunda via de certidão",
+    tituloCurto: "Segunda via de certidão",
+    resumo: "Solicitação de certidões de nascimento, casamento e óbito, com dados para localização do registro.",
+    atalhoResumo: "Nascimento, casamento e óbito",
+    introducao: "A segunda via de certidão pode ser solicitada com informações que ajudem a localizar o registro.",
+    atendimento: "Entre em contato para informar o tipo de certidão desejado e receber orientação sobre dados úteis para localização.",
     comoFunciona: [
-      "Os interessados apresentam o pedido e a documentação para análise pela serventia.",
-      "Depois da conferência e do cumprimento das etapas aplicáveis, a serventia orientará sobre o prosseguimento do procedimento."
+      "A serventia verifica as informações fornecidas e orienta sobre o caminho adequado para a solicitação.",
+      "Quando necessário, poderá haver orientação sobre busca, complementação de dados ou uso de canais oficiais."
     ],
-    documentos: ["[DOCUMENTOS DE IDENTIFICAÇÃO DOS INTERESSADOS]", "[DOCUMENTOS DE ESTADO CIVIL]", "[OUTROS DOCUMENTOS, CONFORME O CASO]"],
-    orientacaoImportante: "Prazos, documentos e demais requisitos dependem da situação de cada interessado. Consulte a serventia com antecedência."
+    documentos: [
+      "Tipo de certidão desejada: nascimento, casamento ou óbito.",
+      "Nome completo da pessoa registrada e outras informações que ajudem na localização.",
+      "Documento de identificação do solicitante, quando aplicável."
+    ],
+    orientacaoImportante: "Confirme previamente a disponibilidade, os dados necessários e a forma de atendimento com a serventia.",
+    seoTitle: "Segunda Via de Certidão em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre segunda via de certidão de nascimento, casamento ou óbito no RCPN Abreu e Lima."
   },
   {
-    slug: "registro-de-obito",
-    etiqueta: "Registro Civil",
-    titulo: "Registro de óbito",
-    resumo: "Registro do falecimento e emissão da respectiva certidão para os fins civis cabíveis.",
-    introducao: "O registro de óbito formaliza o falecimento e permite a emissão da certidão correspondente.",
-    atendimento: "Antes do atendimento, confirme com a serventia quais documentos e declarações devem ser apresentados.",
+    slug: "casamento-civil",
+    aliases: ["habilitacao-de-casamento"],
+    etiqueta: "Serviço",
+    titulo: "Casamento civil e religioso",
+    tituloCurto: "Casamento civil",
+    resumo: "Habilitação, celebração de casamento civil e casamento religioso com efeitos civis.",
+    atalhoResumo: "Habilitação e celebração",
+    introducao: "A serventia orienta sobre habilitação, celebração de casamento civil e casamento religioso com efeitos civis.",
+    atendimento: "O casal deve confirmar previamente os requisitos, prazos e documentos aplicáveis antes de iniciar o procedimento.",
     comoFunciona: [
-      "O declarante apresenta as informações e os documentos relacionados ao falecimento para conferência.",
-      "A serventia analisará os dados e fornecerá as orientações necessárias para a conclusão do registro."
+      "A etapa inicial envolve a orientação sobre o procedimento adequado e a conferência da documentação apresentada.",
+      "Após a análise, a serventia informa os próximos passos, prazos e providências cabíveis."
     ],
-    documentos: ["[DOCUMENTO RELATIVO AO FALECIMENTO]", "[DOCUMENTOS DO FALECIDO E DO DECLARANTE]", "[OUTROS DOCUMENTOS, CONFORME O CASO]"],
-    orientacaoImportante: "A documentação pode variar. Para evitar deslocamentos desnecessários, confirme as exigências antes de comparecer."
+    documentos: [
+      "Documentos de identificação dos interessados.",
+      "Informações de estado civil e dados necessários ao procedimento.",
+      "Documentos adicionais poderão ser solicitados conforme a situação de cada interessado."
+    ],
+    orientacaoImportante: "Prazos, documentos, requisitos e valores podem variar conforme o caso. Confirme as orientações diretamente com a serventia.",
+    seoTitle: "Casamento Civil em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre casamento civil e religioso com efeitos civis no RCPN Abreu e Lima."
+  },
+  {
+    slug: "livro-e",
+    etiqueta: "Serviço",
+    titulo: "Livro E e atos especiais",
+    tituloCurto: "Livro E",
+    resumo: "Registros e transcrições especiais, conforme previsão legal e análise da documentação.",
+    atalhoResumo: "Atos especiais",
+    introducao: "O Livro E reúne atos especiais que dependem de previsão legal, análise documental e orientação específica da serventia.",
+    atendimento: "Procure a serventia para relatar a situação e confirmar se o ato pretendido pode ser iniciado pelo Registro Civil.",
+    comoFunciona: [
+      "A equipe faz uma orientação inicial a partir do tipo de ato, das informações apresentadas e da documentação disponível.",
+      "Podem ser tratados atos especiais e transcrições, quando houver previsão legal e documentação adequada."
+    ],
+    documentos: [
+      "Informações sobre o ato especial pretendido.",
+      "Documentos pessoais das partes interessadas ou representantes.",
+      "Documentos específicos serão indicados após análise inicial da situação."
+    ],
+    orientacaoImportante: "Não há lista única de documentos para atos especiais. Confirme previamente a disponibilidade e a documentação necessária com a serventia.",
+    seoTitle: "Livro E em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre Livro E, atos especiais e transcrições no Registro Civil de Abreu e Lima."
+  },
+  {
+    slug: "uniao-estavel",
+    etiqueta: "Serviço",
+    titulo: "União estável",
+    tituloCurto: "União estável",
+    resumo: "Termo declaratório, registro de união estável e certificação eletrônica, quando aplicável.",
+    atalhoResumo: "Termo e registro",
+    introducao: "A serventia orienta sobre procedimentos relacionados à união estável, observando a documentação apresentada e a finalidade pretendida.",
+    atendimento: "Confirme previamente qual procedimento se aplica ao seu caso e quais informações devem ser apresentadas.",
+    comoFunciona: [
+      "O atendimento inicial identifica a necessidade dos interessados e o procedimento registral adequado.",
+      "A serventia informa as etapas cabíveis e eventuais providências complementares."
+    ],
+    documentos: [
+      "Documentos de identificação dos interessados.",
+      "Informações sobre a declaração, o registro ou a certificação pretendida.",
+      "Documentação complementar poderá ser indicada conforme análise da serventia."
+    ],
+    orientacaoImportante: "A orientação depende da finalidade e das circunstâncias apresentadas. Confirme documentos e disponibilidade antes de comparecer.",
+    seoTitle: "União Estável em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre união estável, termo declaratório e registro no RCPN Abreu e Lima."
+  },
+  {
+    slug: "retificacoes",
+    etiqueta: "Serviço",
+    titulo: "Retificações e averbações",
+    tituloCurto: "Retificações e averbações",
+    resumo: "Correções e atualizações em registros civis, conforme análise da serventia e documentos exigidos.",
+    atalhoResumo: "Correções, averbações e nome",
+    introducao: "Retificações e averbações podem ser necessárias para corrigir, atualizar ou complementar informações constantes em registros civis.",
+    atendimento: "Apresente sua dúvida à serventia para receber orientação sobre a possibilidade do procedimento e a documentação inicial.",
+    comoFunciona: [
+      "A equipe avalia a natureza da alteração pretendida e orienta sobre o procedimento mais adequado.",
+      "Dependendo do caso, poderão ser solicitados documentos de apoio, certidões ou análise complementar."
+    ],
+    documentos: [
+      "Indicação do registro que precisa ser corrigido, atualizado ou averbado.",
+      "Certidões e documentos que ajudem a demonstrar a informação correta.",
+      "Outros documentos poderão ser necessários conforme a análise do caso."
+    ],
+    orientacaoImportante: "Retificações e averbações dependem da análise da serventia e da situação concreta. Evite comparecer sem confirmar a orientação inicial.",
+    seoTitle: "Retificação de Registro Civil em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre retificações e averbações em registros civis no RCPN Abreu e Lima."
+  },
+  {
+    slug: "alteracao-nome",
+    etiqueta: "Serviço",
+    titulo: "Alteração de prenome e sobrenome",
+    tituloCurto: "Alteração de nome",
+    resumo: "Orientação sobre alteração de prenome, inclusão de sobrenome e demais providências registrais.",
+    atalhoResumo: "Prenome e sobrenome",
+    introducao: "A serventia presta orientação inicial sobre alteração de prenome, inclusão de sobrenome e demais providências registrais.",
+    atendimento: "Entre em contato antes de comparecer para confirmar se o procedimento pretendido pode ser iniciado e quais documentos serão analisados.",
+    comoFunciona: [
+      "A orientação inicial identifica a alteração pretendida e as circunstâncias do pedido.",
+      "A serventia informa os próximos passos e eventual necessidade de documentos ou providências complementares."
+    ],
+    documentos: [
+      "Documentos de identificação da pessoa interessada.",
+      "Informações sobre o registro civil a ser analisado.",
+      "Documentos complementares poderão ser indicados após a orientação inicial."
+    ],
+    orientacaoImportante: "Procedimentos relacionados ao nome exigem análise do caso. Confirme previamente documentos, requisitos e disponibilidade com a serventia.",
+    seoTitle: "Alteração de Nome em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre alteração de prenome, sobrenome e providências registrais no RCPN Abreu e Lima."
+  },
+  {
+    slug: "cpf",
+    etiqueta: "Serviço",
+    titulo: "CPF",
+    tituloCurto: "CPF",
+    resumo: "Serviços de CPF disponíveis no atendimento do cartório, de acordo com as regras aplicáveis.",
+    atalhoResumo: "Inscrição, alteração e 2ª via",
+    introducao: "A serventia pode orientar sobre serviços relacionados ao CPF, conforme as regras vigentes e a disponibilidade aplicável ao atendimento.",
+    atendimento: "Confirme previamente se o serviço de CPF desejado está disponível e quais informações serão necessárias.",
+    comoFunciona: [
+      "O atendimento identifica a necessidade do usuário e verifica a disponibilidade do serviço.",
+      "A equipe informa as providências cabíveis conforme o caso e as regras aplicáveis."
+    ],
+    documentos: [
+      "Documento de identificação da pessoa interessada, quando aplicável.",
+      "Informações cadastrais necessárias ao atendimento solicitado.",
+      "Outros dados ou documentos poderão ser solicitados conforme a disponibilidade e as regras aplicáveis."
+    ],
+    orientacaoImportante: "Não presuma que todo procedimento de CPF estará disponível em todos os casos. Confirme previamente com a serventia.",
+    seoTitle: "CPF no Cartório em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoDescription: "Orientações sobre serviços de CPF no cartório em Abreu e Lima, conforme disponibilidade e regras aplicáveis."
   }
+];
+
+window.SERVICE_SHORTCUTS = [
+  "registro-civil",
+  "segunda-via-certidao",
+  "retificacoes",
+  "cpf"
 ];

@@ -2,6 +2,14 @@
 <!-- Substitua www.seudominio.com.br pelo domínio oficial antes da publicação. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.seudominio.com.br/</loc></url>
+  <url><loc>https://www.seudominio.com.br/registro-civil.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/segunda-via-certidao.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/casamento-civil.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/livro-e.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/uniao-estavel.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/retificacoes.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/alteracao-nome.html</loc></url>
+  <url><loc>https://www.seudominio.com.br/cpf.html</loc></url>
   <url><loc>https://www.seudominio.com.br/registro-de-nascimento.html</loc></url>
   <url><loc>https://www.seudominio.com.br/habilitacao-de-casamento.html</loc></url>
   <url><loc>https://www.seudominio.com.br/registro-de-obito.html</loc></url>
