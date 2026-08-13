@@ -15,7 +15,7 @@ Site estático, responsivo e sem dependências externas. Pode ser aberto diretam
 
 ## Personalização
 
-1. **Logo:** os espaços reservados estão no cabeçalho e rodapé. Quando os arquivos forem fornecidos, crie uma pasta de imagens e substitua os blocos `.logo-placeholder` por elementos `img` com texto alternativo, largura e altura definidos.
+1. **Imagens:** a logo e a imagem institucional ficam em `img/logo.png` e `img/institucional.png`. Ambas são exibidas inteiras, sem corte.
 2. **Cores:** altere somente as variáveis no início de `assets/css/style.css`. A paleta atual usa azul-marinho, branco azulado e o gradiente bronze/dourado informado.
 3. **Dados:** edite `assets/js/config.js`. O Instagram está vazio e, por isso, não aparece no site.
 4. **Serviços:** edite `assets/js/services.js`. Os textos são orientativos para não criar exigências não confirmadas.

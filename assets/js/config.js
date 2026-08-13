@@ -12,7 +12,6 @@ window.SITE_CONFIG = {
   cep: "53.510-170",
   telefoneServentia: "(81) 98509-3030",
   telefoneHref: "+5581985093030",
-  whatsapp: "5581985093030",
   email: "oficial.rcpnabreuelima@gmail.com",
   horario: ["Segunda a sexta", "8h às 12h", "14h às 16h"],
   plantao: ["Sábado e domingo", "8h às 12h"],
