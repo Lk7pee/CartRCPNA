@@ -4,6 +4,7 @@
   --cor-secundaria: #b98a66;
   --cor-bronze: #c79a74;
   --cor-destaque: #d6ac85;
+  --cor-amarelo: #f2c957;
   --cor-fundo: #f7f8fa;
   --cor-superficie: #ffffff;
   --cor-texto: #182235;
@@ -70,6 +71,63 @@ p { margin: 0 0 1rem; }
 .btn-primary { background: linear-gradient(135deg, var(--cor-secundaria), var(--cor-destaque)); color: var(--cor-primaria); }
 .btn-secondary { border-color: rgba(255,255,255,.45); color: #fff; background: transparent; }
 .btn-dark { background: var(--cor-primaria); color: #fff; }
+.address-banner { background: #fffbf0; border-block: 3px solid var(--cor-amarelo); }
+.address-banner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 43rem) clamp(12rem, 19vw, 16rem);
+  grid-template-areas: "intro photo" "location photo" "actions photo";
+  justify-content: space-between;
+  align-content: center;
+  gap: 1rem clamp(2rem, 5vw, 5rem);
+  padding-block: clamp(1.5rem, 3vw, 2.75rem);
+}
+.address-banner-intro { grid-area: intro; align-self: end; }
+.address-banner-intro h2 { font-size: clamp(1.75rem, 3.5vw, 3.1rem); text-wrap: balance; }
+.address-banner-intro p { max-width: 62ch; margin: 0; }
+.address-banner-location { grid-area: location; align-self: center; margin: 0; border-left: 3px solid var(--cor-bronze); padding-left: 1rem; }
+.address-banner-location strong { display: block; }
+.notice-photo { display: block; width: 100%; height: auto; object-fit: contain; border-radius: .5rem; }
+.address-banner .notice-photo { grid-area: photo; align-self: center; box-shadow: var(--sombra); }
+.notice-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.address-banner .notice-actions { grid-area: actions; align-self: start; }
+.notice-secondary { color: var(--cor-primaria); background: transparent; border-color: var(--cor-secundaria); }
+.notice-actions .btn { transition: background-color .18s, box-shadow .18s; }
+.notice-actions .btn:hover { box-shadow: 0 3px 10px rgba(21,32,52,.18); }
+.notice-secondary:hover { background: #fff2cf; }
+.duty-section { padding-block: clamp(2.5rem, 5vw, 4.5rem); background: var(--cor-superficie); }
+.duty-section h2 { font-size: clamp(1.8rem, 3.8vw, 3.3rem); text-wrap: balance; text-transform: uppercase; margin-bottom: 1.75rem; }
+.duty-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.duty-schedule { padding-left: 1rem; border-left: 3px solid var(--cor-bronze); }
+.duty-schedule strong, .duty-schedule span { display: block; }
+.duty-schedule span { font: bold clamp(1.7rem, 3vw, 2.15rem)/1.25 Georgia, serif; }
+.duty-phone-label { margin: 1.25rem 0 .4rem; font-size: .88rem; font-weight: 700; text-transform: uppercase; }
+.duty-call { gap: 1rem; line-height: 1.4; font-weight: 500; }
+.duty-call strong { display: block; font-size: 1.4rem; }
+.phone-icon { flex: none; }
+.duty-guidance { margin: 1.25rem 0 0; color: var(--cor-texto-suave); }
+.duty-documents { background: #fbf8f2; border: 1px solid #e7ddcf; border-radius: var(--raio); padding: clamp(1.25rem, 3vw, 2.25rem); }
+.duty-documents h3 { font-size: clamp(1.5rem, 2.3vw, 2rem); }
+.duty-documents h4 { margin: 1.25rem 0 .4rem; }
+.duty-documents ul { margin: 0; padding-left: 1.3rem; }
+.duty-documents li + li { margin-top: .45rem; }
+.duty-documents li::marker { color: #8a633d; }
+.duty-backup { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--cor-borda); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.duty-backup h3 { margin-bottom: .4rem; font-size: 1.2rem; }
+.duty-backup p { margin: 0; }
+.duty-backup .btn { gap: .6rem; font-weight: 600; text-align: center; }
+@media (max-width: 760px) {
+  .duty-grid { grid-template-columns: 1fr; }
+  .duty-backup .btn { max-width: 100%; }
+}
+@media (max-width: 650px) {
+  .address-banner-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(6.5rem, 32%);
+    grid-template-areas: "intro intro" "location photo" "actions actions";
+    gap: 1rem;
+  }
+  .address-banner-location { padding-left: .75rem; }
+  .notice-actions .btn { flex: 1 1 auto; }
+}
 .hero-card { align-self: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); padding: clamp(1rem, 2.5vw, 1.5rem); border-radius: .75rem; backdrop-filter: blur(10px); box-shadow: 0 22px 48px rgba(0,0,0,.16); }
 .institutional-image { display: block; width: 100%; height: auto; border-radius: .5rem; object-fit: contain; }
 .service-shortcuts { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin-top: 1.25rem; position: relative; z-index: 1; }

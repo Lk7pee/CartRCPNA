@@ -1,7 +1,7 @@
 window.SERVICES = [
   {
     slug: "registro-civil",
-    aliases: ["registro-de-nascimento", "registro-de-obito"],
+    aliases: ["registro-de-nascimento"],
     etiqueta: "Serviço",
     titulo: "Registro de nascimento, casamento e óbito",
     tituloCurto: "Registros civis",
@@ -19,8 +19,8 @@ window.SERVICES = [
       "Outras informações ou documentos poderão ser solicitados após análise da serventia."
     ],
     orientacaoImportante: "Documentos, requisitos, prazos e valores podem variar conforme o caso. Confirme as informações diretamente com a serventia antes de comparecer.",
-    seoTitle: "Registro Civil em Abreu e Lima-PE | RCPN Abreu e Lima",
-    seoDescription: "Orientações sobre registro de nascimento, casamento e óbito no RCPN Abreu e Lima."
+    seoTitle: "Registro Civil | Cartório de Registro Civil de Abreu e Lima",
+    seoDescription: "Orientações sobre registro de nascimento, casamento e óbito no Cartório de Registro Civil de Abreu e Lima."
   },
   {
     slug: "segunda-via-certidao",
@@ -41,8 +41,8 @@ window.SERVICES = [
       "Documento de identificação do solicitante, quando aplicável."
     ],
     orientacaoImportante: "Confirme previamente a disponibilidade, os dados necessários e a forma de atendimento com a serventia.",
-    seoTitle: "Segunda Via de Certidão em Abreu e Lima-PE | RCPN Abreu e Lima",
-    seoDescription: "Orientações sobre segunda via de certidão de nascimento, casamento ou óbito no RCPN Abreu e Lima."
+    seoTitle: "Segunda Via de Certidão | Cartório de Registro Civil de Abreu e Lima",
+    seoDescription: "Orientações sobre segunda via de certidão de nascimento, casamento ou óbito no Cartório de Registro Civil de Abreu e Lima."
   },
   {
     slug: "casamento-civil",
@@ -64,8 +64,8 @@ window.SERVICES = [
       "Documentos adicionais poderão ser solicitados conforme a situação de cada interessado."
     ],
     orientacaoImportante: "Prazos, documentos, requisitos e valores podem variar conforme o caso. Confirme as orientações diretamente com a serventia.",
-    seoTitle: "Casamento Civil em Abreu e Lima-PE | RCPN Abreu e Lima",
-    seoDescription: "Orientações sobre casamento civil e religioso com efeitos civis no RCPN Abreu e Lima."
+    seoTitle: "Casamento Civil | Cartório de Registro Civil de Abreu e Lima",
+    seoDescription: "Orientações sobre casamento civil e religioso com efeitos civis no Cartório de Registro Civil de Abreu e Lima."
   },
   {
     slug: "livro-e",
@@ -86,7 +86,7 @@ window.SERVICES = [
       "Documentos específicos serão indicados após análise inicial da situação."
     ],
     orientacaoImportante: "Não há lista única de documentos para atos especiais. Confirme previamente a disponibilidade e a documentação necessária com a serventia.",
-    seoTitle: "Livro E em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoTitle: "Livro E | Cartório de Registro Civil de Abreu e Lima",
     seoDescription: "Orientações sobre Livro E, atos especiais e transcrições no Registro Civil de Abreu e Lima."
   },
   {
@@ -108,8 +108,8 @@ window.SERVICES = [
       "Documentação complementar poderá ser indicada conforme análise da serventia."
     ],
     orientacaoImportante: "A orientação depende da finalidade e das circunstâncias apresentadas. Confirme documentos e disponibilidade antes de comparecer.",
-    seoTitle: "União Estável em Abreu e Lima-PE | RCPN Abreu e Lima",
-    seoDescription: "Orientações sobre união estável, termo declaratório e registro no RCPN Abreu e Lima."
+    seoTitle: "União Estável | Cartório de Registro Civil de Abreu e Lima",
+    seoDescription: "Orientações sobre união estável, termo declaratório e registro no Cartório de Registro Civil de Abreu e Lima."
   },
   {
     slug: "retificacoes",
@@ -130,8 +130,8 @@ window.SERVICES = [
       "Outros documentos poderão ser necessários conforme a análise do caso."
     ],
     orientacaoImportante: "Retificações e averbações dependem da análise da serventia e da situação concreta. Evite comparecer sem confirmar a orientação inicial.",
-    seoTitle: "Retificação de Registro Civil em Abreu e Lima-PE | RCPN Abreu e Lima",
-    seoDescription: "Orientações sobre retificações e averbações em registros civis no RCPN Abreu e Lima."
+    seoTitle: "Retificação de Registro Civil | Cartório de Registro Civil de Abreu e Lima",
+    seoDescription: "Orientações sobre retificações e averbações em registros civis no Cartório de Registro Civil de Abreu e Lima."
   },
   {
     slug: "alteracao-nome",
@@ -152,8 +152,8 @@ window.SERVICES = [
       "Documentos complementares poderão ser indicados após a orientação inicial."
     ],
     orientacaoImportante: "Procedimentos relacionados ao nome exigem análise do caso. Confirme previamente documentos, requisitos e disponibilidade com a serventia.",
-    seoTitle: "Alteração de Nome em Abreu e Lima-PE | RCPN Abreu e Lima",
-    seoDescription: "Orientações sobre alteração de prenome, sobrenome e providências registrais no RCPN Abreu e Lima."
+    seoTitle: "Alteração de Nome | Cartório de Registro Civil de Abreu e Lima",
+    seoDescription: "Orientações sobre alteração de prenome, sobrenome e providências registrais no Cartório de Registro Civil de Abreu e Lima."
   },
   {
     slug: "cpf",
@@ -174,7 +174,7 @@ window.SERVICES = [
       "Outros dados ou documentos poderão ser solicitados conforme a disponibilidade e as regras aplicáveis."
     ],
     orientacaoImportante: "Não presuma que todo procedimento de CPF estará disponível em todos os casos. Confirme previamente com a serventia.",
-    seoTitle: "CPF no Cartório em Abreu e Lima-PE | RCPN Abreu e Lima",
+    seoTitle: "CPF | Cartório de Registro Civil de Abreu e Lima",
     seoDescription: "Orientações sobre serviços de CPF no cartório em Abreu e Lima, conforme disponibilidade e regras aplicáveis."
   }
 ];

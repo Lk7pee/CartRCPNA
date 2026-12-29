@@ -1,5 +1,8 @@
 (function () {
   const services = window.SERVICES;
+  const days = document.getElementById("duty-days").textContent;
+  const time = document.getElementById("duty-time").textContent.toLowerCase();
+  document.querySelector("[data-duty-hours]").textContent = `${days}, ${time}`;
   const bySlug = slug => services.find(service => service.slug === slug);
 
   const shortcutGrid = document.querySelector("[data-service-shortcuts]");
@@ -46,7 +49,7 @@
       form.reportValidity();
       return;
     }
-    const subject = `[Site RCPN] ${form.assunto.value}`;
+    const subject = `[Cartório de Registro Civil] ${form.assunto.value}`;
     const body = `Nome: ${form.nome.value}\nE-mail para resposta: ${form.email.value}\n\nMensagem:\n${form.mensagem.value}`;
     const device = window.openCartorioEmail({ subject, body });
     status.hidden = false;
