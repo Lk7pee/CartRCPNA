@@ -34,10 +34,11 @@
     document.getElementById(button.getAttribute("aria-controls")).hidden = expanded;
   }));
 
-  const form = document.getElementById("contact-form");
-  const status = document.getElementById("form-status");
-  form.addEventListener("submit", async event => {
+  function prepareEmail(event) {
     event.preventDefault();
+    const form = event.currentTarget;
+    const status = form.querySelector(".form-status");
+    status.hidden = true;
     form.querySelectorAll(".field-error").forEach(el => el.textContent = "");
     if (form.website.value) return;
     if (!form.checkValidity()) {
@@ -54,5 +55,8 @@
     const device = window.openCartorioEmail({ subject, body });
     status.hidden = false;
     status.textContent = device === "mobile" ? "Abrindo o aplicativo de e-mail do dispositivo…" : "Abrindo o Gmail com a mensagem preenchida…";
+  }
+  document.querySelectorAll("form.form-card").forEach(form => {
+    form.addEventListener("submit", prepareEmail);
   });
 })();

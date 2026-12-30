@@ -24,7 +24,7 @@
   const instagram = c.instagram ? `<a href="${c.instagram}" target="_blank" rel="noopener noreferrer">Instagram <span class="sr-only">(abre em nova aba)</span></a>` : "";
   document.querySelector("[data-site-footer]").innerHTML = `
     <div class="container footer-grid">
-      <div><div class="footer-brand"><span class="logo-placeholder small"><img src="img/logo.png" width="1254" height="1254" alt=""></span><strong>${c.nomeCurto}</strong></div><p>${c.nomeInstituicao}</p><p>CNPJ ${c.cnpj}</p><p>${c.responsavel} · ${c.cargoResponsavel}</p></div>
+      <div><div class="footer-brand"><span class="logo-placeholder small"><img src="img/logo.png" width="1254" height="1254" alt=""></span><strong>${c.nomeCurto}</strong></div><p>${c.nomeInstituicao}</p><p>${c.responsavel} · ${c.cargoResponsavel}</p></div>
       <div><h2>Navegação</h2><a href="${homePrefix || "index.html"}">Início</a>${link("#sobre", "Sobre")}${link("#servicos", "Serviços")}<a href="${c.justicaAberta}" target="_blank" rel="noopener noreferrer">Justiça Aberta <span class="sr-only">(abre em nova aba)</span></a>${link("#contato", "Contato")}<a href="politica-privacidade.html">Política de Privacidade</a></div>
       <div><h2>Fale conosco</h2><a href="tel:${c.telefoneHref}">${c.telefoneServentia}</a><a href="mailto:${c.email}">${c.email}</a>${instagram}<p>${c.endereco}.<br>${c.referencia}</p><a href="${mapsUrl}">Como chegar</a><a href="${homePrefix}#plantao-obito">Plantão de Óbito</a><p>Ligue antes de comparecer ao plantão.</p></div>
     </div><div class="container footer-bottom"><span>© ${c.anoCopyright} ${c.nomeCurto}. Direitos reservados.</span><span>Desenvolvido por: ${c.desenvolvedor}</span></div>`;

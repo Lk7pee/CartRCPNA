@@ -2,7 +2,6 @@ window.SITE_CONFIG = {
   nomeInstituicao: "Serventia do Registro Civil das Pessoas Naturais — Sede — Abreu e Lima",
   nomeCurto: "Cartório de Registro Civil de Abreu e Lima",
   subtituloInstitucional: "Registro Civil das Pessoas Naturais",
-  cnpj: "65.478.065/0001-92",
   responsavel: "Franklin Nogueira",
   cargoResponsavel: "Oficial Titular",
   municipio: "Abreu e Lima-PE",

@@ -74,13 +74,35 @@ p { margin: 0 0 1rem; }
 .address-banner { background: #fffbf0; border-block: 3px solid var(--cor-amarelo); }
 .address-banner-layout {
   display: grid;
-  grid-template-columns: minmax(0, 43rem) clamp(12rem, 19vw, 16rem);
-  grid-template-areas: "intro photo" "location photo" "actions photo";
-  justify-content: space-between;
-  align-content: center;
-  gap: 1rem clamp(2rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
   padding-block: clamp(1.5rem, 3vw, 2.75rem);
 }
+.address-notice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 34%);
+  grid-template-areas: "intro intro" "location photo" "actions photo";
+  gap: 1.25rem;
+}
+.address-banner .form-card {
+  width: min(100%, 30rem);
+  justify-self: center;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid var(--cor-borda);
+  box-shadow: var(--sombra);
+}
+.address-banner .form-card h3 { margin-bottom: .5rem; }
+.address-banner .form-card > p { margin-bottom: .75rem; line-height: 1.45; }
+.address-form-sender {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  column-gap: .875rem;
+}
+.address-banner .field { margin-bottom: .75rem; }
+.address-banner .field :is(input, select, textarea) { padding: .5rem .75rem; }
+.address-banner .field textarea { display: block; min-height: 5.5rem; }
+.address-banner .field-error:empty { display: none; }
 .address-banner-intro { grid-area: intro; align-self: end; }
 .address-banner-intro h2 { font-size: clamp(1.75rem, 3.5vw, 3.1rem); text-wrap: balance; }
 .address-banner-intro p { max-width: 62ch; margin: 0; }
@@ -111,16 +133,15 @@ p { margin: 0 0 1rem; }
 .duty-documents ul { margin: 0; padding-left: 1.3rem; }
 .duty-documents li + li { margin-top: .45rem; }
 .duty-documents li::marker { color: #8a633d; }
-.duty-backup { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--cor-borda); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.duty-backup { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--cor-borda); }
 .duty-backup h3 { margin-bottom: .4rem; font-size: 1.2rem; }
 .duty-backup p { margin: 0; }
-.duty-backup .btn { gap: .6rem; font-weight: 600; text-align: center; }
 @media (max-width: 760px) {
+  .address-banner-layout { grid-template-columns: minmax(0, 1fr); }
   .duty-grid { grid-template-columns: 1fr; }
-  .duty-backup .btn { max-width: 100%; }
 }
 @media (max-width: 650px) {
-  .address-banner-layout {
+  .address-notice {
     grid-template-columns: minmax(0, 1fr) minmax(6.5rem, 32%);
     grid-template-areas: "intro intro" "location photo" "actions actions";
     gap: 1rem;

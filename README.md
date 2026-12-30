@@ -26,11 +26,11 @@ Site estático, responsivo e sem dependências externas. Pode ser aberto diretam
 
 ## Plantão de registro de óbito
 
-A seção `#plantao-obito` de `index.html` reúne o horário, os telefones e a documentação. O contato, as dúvidas frequentes, as páginas de serviço e o rodapé apontam para essa mesma orientação.
+A seção `#plantao-obito` de `index.html` reúne o horário, o telefone e a documentação. O contato, as dúvidas frequentes, as páginas de serviço e o rodapé apontam para essa mesma orientação.
 
 ## Observações de privacidade
 
-O telefone do oficial responsável está disponível como canal adicional para dificuldades no atendimento do plantão. A política de privacidade deve passar por revisão jurídica antes da publicação.
+A política de privacidade deve passar por revisão jurídica antes da publicação.
 
 ## Teste local
 
